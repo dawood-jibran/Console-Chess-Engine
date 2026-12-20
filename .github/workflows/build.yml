@@ -1,0 +1,17 @@
+name: Build C++ Console Chess Engine
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile with g++
+        run: g++ -std=c++17 -Wall -Wextra src/main.cpp src/ChessGame.cpp -o chess.exe
