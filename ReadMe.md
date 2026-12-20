@@ -1,4 +1,5 @@
 # Console Chess Engine (C++)
+[[https://github.com/dawood-jibran/Console-Chess-Engine/actions/workflows/build.yml/badge.svg]](https://github.com/dawood-jibran/Console-Chess-Engine/actions/workflows/build.yml)
 
 An object-oriented console chess engine built in **C++** as an **OOP Lab** semester-end project at **FAST-NUCES** (Chiniot-Faisalabad Campus).
 
